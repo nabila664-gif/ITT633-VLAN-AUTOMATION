@@ -1,0 +1,19 @@
+M2 NETWORK AUTOMATION VERIFICATION REPORT
+Date: 2026-12-08 22:05:36
+GNS3 VM: 192.168.56.101
+=======================================================
+PASS: OVS1-CORE eth0 trunk | Expected: [10, 20, 30, 50, 99] | Actual: [10, 20, 30, 50, 99]
+PASS: OVS1-CORE eth1 trunk | Expected: [10, 20, 30, 50, 99] | Actual: [10, 20, 30, 50, 99]
+PASS: OVS1-CORE eth2 access | Expected VLAN: 99 | Actual VLAN: 99
+PASS: OVS2-ACCESS eth0 trunk | Expected: [10, 20, 30, 50, 99] | Actual: [10, 20, 30, 50, 99]
+PASS: OVS2-ACCESS eth1 access | Expected VLAN: 10 | Actual VLAN: 10
+PASS: OVS2-ACCESS eth2 access | Expected VLAN: 20 | Actual VLAN: 20
+PASS: OVS2-ACCESS eth3 access | Expected VLAN: 30 | Actual VLAN: 30
+PASS: OVS3-ACCESS eth0 trunk | Expected: [10, 20, 30, 50, 99] | Actual: [10, 20, 30, 50, 99]
+PASS: OVS3-ACCESS eth1 access | Expected VLAN: 10 | Actual VLAN: 10
+PASS: OVS3-ACCESS eth2 access | Expected VLAN: 20 | Actual VLAN: 20
+PASS: OVS3-ACCESS eth3 access | Expected VLAN: 50 | Actual VLAN: 50
+=======================================================
+Checks passed: 11
+Checks failed: 0
+Total checks: 11
